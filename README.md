@@ -1,1 +1,9 @@
 # snhuPortfolio
+
+Reflection on Agile Development and Teamwork
+
+Understanding user needs starts with actually listening and translating what users are asking for into something actionable. Instead of guessing what a user wants, I learned to break their needs down into specific features and behaviors that can be built into a program. Creating user stories made this process a lot easier because it forces you to think from the user’s perspective. Writing them in the format of “as a user, I want…” keeps the focus on delivering real value instead of just building random features. It also helps prioritize what actually matters versus what just sounds good.
+
+When it comes to developing programs, I’ve learned that structure matters more than speed. Agile gave me a framework to build in small, manageable pieces instead of trying to do everything at once. Practices like sprint planning, daily stand-ups, and retrospectives helped keep progress consistent and allowed for adjustments along the way. In the future, I want to continue using iterative development and backlog prioritization because they make projects feel more controlled and less chaotic. Agile also made it easier to adapt when requirements changed, which is something that happens in real-world development all the time.
+
+Being a good team member in software development goes beyond just writing code. It means communicating clearly, being reliable, and making sure your work doesn’t create problems for others. Throughout this course, I saw how important it is to stay aligned with the team and be open to feedback. A strong team member takes responsibility for their work, helps remove blockers when possible, and contributes to a positive workflow. At the end of the day, good teamwork is what turns individual effort into a successful project.
